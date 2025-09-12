@@ -23,7 +23,7 @@ A data-driven approach to forecasting inflation trends in Pakistan. This project
 
 ## 📂 Other Projects
 
-- [Diet Plan Recommendation System](https://github.com/Usmantech125/diet-plan-recommendation-system)
+- [Fake News Detector ](https://github.com/Usmantech125/fake-news-detector)
 - [Salary Prediction](https://github.com/Usmantech125/salary-prediction)
 - [Heart Disease Prediction](https://github.com/Usmantech125/heart-disease-prediction)
 - [MNIST Digit Classifier](https://github.com/Usmantech125/mnist-digit-classifier)
